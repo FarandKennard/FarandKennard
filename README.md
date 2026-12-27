@@ -1,43 +1,41 @@
-<img src="https://capsule-render.vercel.app/api?type=slice&color=0:FF4FD8,50:B8A1FF,100:00F0FF&height=220&section=header&text=FARAND.EXE&fontSize=60&fontColor=FFFFFF&stroke=1A0033&strokeWidth=2&rotate=13&fontAlignY=32&fontAlign=68" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:CBA6F7,100:F5C2E7&height=220&section=header&text=Farand%20Kennard&fontSize=50&fontColor=CBA6F7" width="100%">
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&color=FF4FD8&center=true&vCenter=true&width=600&lines=*.%E2%9C%A6+welcome+2+my+cyberspace+%E2%9C%A6.*;loading+beginner+programmer...;now+teaching+computers+2+see">
+  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&size=22&color=CBA6F7&center=true&vCenter=true&width=500&lines=hi%2C+welcome+to+my+little+corner+%E2%9C%A8;beginner+programmer+from+Indonesia;making+computers+see+%F0%9F%91%80">
 </p>
 
-<p align="center">✦ . ⁺ . ✧ . ⁺ . ✦ . ⁺ . ✧ . ⁺ . ✦</p>
-
-```text
-[ about_me.txt ]                          _ □ ✕
-------------------------------------------------
- name    : Farand Kennard
- loc     : Indonesia
- status  : ★ online ★
- quest   : computer vision
- latest  : hand-blur ✌
-------------------------------------------------
-```
-
-<h3 align="center">💿 MY SOFTWARE 💿</h3>
+<h3 align="center">˚ ₊ ‧ 🌷 about me 🌷 ‧ ₊ ˚</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PYTHON-00F0FF?style=for-the-badge&logo=python&logoColor=1A0033">
-  <img src="https://img.shields.io/badge/OPENCV-FF4FD8?style=for-the-badge&logo=opencv&logoColor=1A0033">
-  <img src="https://img.shields.io/badge/MEDIAPIPE-B8A1FF?style=for-the-badge&logo=mediapipe&logoColor=1A0033">
-  <img src="https://img.shields.io/badge/GIT-C0C0C0?style=for-the-badge&logo=git&logoColor=1A0033">
+  🔭 exploring OpenCV and hand tracking<br>
+  🌱 learning computer vision, one project at a time<br>
+  🛠️ latest: <a href="https://github.com/FarandKennard/hand-blur">hand-blur</a>
 </p>
 
-<h3 align="center">⚡ POWER LEVEL ⚡</h3>
+<h3 align="center">˚ ₊ ‧ 🧁 tools 🧁 ‧ ₊ ˚</h3>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=FarandKennard&background=1A0033&border=00F0FF&ring=FF4FD8&fire=00F0FF&currStreakLabel=FF4FD8&sideLabels=00F0FF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=C0C0C0">
+  <img src="https://img.shields.io/badge/Python-CBA6F7?style=for-the-badge&logo=python&logoColor=1E1E2E">
+  <img src="https://img.shields.io/badge/OpenCV-F5C2E7?style=for-the-badge&logo=opencv&logoColor=1E1E2E">
+  <img src="https://img.shields.io/badge/MediaPipe-89DCEB?style=for-the-badge&logo=mediapipe&logoColor=1E1E2E">
+  <img src="https://img.shields.io/badge/Git-FAB387?style=for-the-badge&logo=git&logoColor=1E1E2E">
 </p>
 
-<h3 align="center">🐍 SNAKE.GAME 🐍</h3>
-
-<img src="https://raw.githubusercontent.com/FarandKennard/FarandKennard/output/snake-dark.svg" width="100%">
+<h3 align="center">˚ ₊ ‧ 🌙 stats 🌙 ‧ ₊ ˚</h3>
 
 <p align="center">
-  <a href="https://github.com/FarandKennard/hand-blur"><img src="https://img.shields.io/badge/%E2%96%B6_PLAY-hand--blur-FF4FD8?style=for-the-badge&labelColor=1A0033"></a>
+  <img src="https://streak-stats.demolab.com?user=FarandKennard&theme=catppuccin-mocha&hide_border=true">
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F0FF,50:B8A1FF,100:FF4FD8&height=100&section=footer" width="100%">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FarandKennard&layout=compact&theme=catppuccin_mocha&hide_border=true">
+</p>
+
+<h3 align="center">˚ ₊ ‧ 🐍 snake 🐍 ‧ ₊ ˚</h3>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FarandKennard/FarandKennard/output/snake-dark.svg">
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/FarandKennard/FarandKennard/output/snake.svg" width="100%">
+</picture>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:CBA6F7,100:F5C2E7&height=100&section=footer" width="100%">
