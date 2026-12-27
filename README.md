@@ -64,23 +64,27 @@ Currently learning to build things with code while exploring different creative 
 
 <div align="center">
 
-<a href="https://github.com/FarandKennard">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=FarandKennard&repo=hand-blur&theme=midnight-purple&hide_border=true&bg_color=080808&title_color=ff78c8&icon_color=bd72ff&text_color=ffffff"/>
+<a href="https://github.com/FarandKennard/hand-blur">
+<img src="https://img.shields.io/badge/HAND--BLUR-Python-111111?style=for-the-badge&logo=python&logoColor=ff78c8"/>
+</a>
+
+<a href="https://github.com/FarandKennard/Painting-with-hand">
+<img src="https://img.shields.io/badge/PAINTING--WITH--HAND-OpenCV-24134a?style=for-the-badge&logo=opencv&logoColor=white"/>
 </a>
 
 </div>
 
+
 ---
+
 
 ## ✦ GITHUB STATISTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=FarandKennard&show_icons=true&hide_border=true&bg_color=080808&title_color=ff78c8&icon_color=bd72ff&text_color=ffffff"/>
+<img src="https://github-readme-stats.vercel.app/api?username=FarandKennard&show_icons=true&theme=midnight-purple&hide_border=true" width="48%"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FarandKennard&layout=compact&hide_border=true&bg_color=080808&title_color=ff78c8&text_color=ffffff"/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=FarandKennard&bg_color=080808&color=ffffff&line=bd72ff&point=ff78c8&area=true&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FarandKennard&layout=compact&theme=midnight-purple&hide_border=true" width="48%"/>
 
 </div>
 
