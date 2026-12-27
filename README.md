@@ -1,41 +1,33 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:CBA6F7,100:F5C2E7&height=220&section=header&text=Farand%20Kennard&fontSize=50&fontColor=CBA6F7" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1A1033,100:2D1B4E&height=220&section=header&text=Farand%20Kennard&fontSize=48&fontColor=C9B6F2&fontAlignY=38&desc=quietly%20teaching%20computers%20to%20see&descSize=16&descAlignY=58" width="100%">
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&size=22&color=CBA6F7&center=true&vCenter=true&width=500&lines=hi%2C+welcome+to+my+little+corner+%E2%9C%A8;beginner+programmer+from+Indonesia;making+computers+see+%F0%9F%91%80">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&color=A78BFA&center=true&vCenter=true&width=500&lines=beginner+programmer+from+Indonesia;exploring+computer+vision;one+project+at+a+time">
 </p>
 
-<h3 align="center">˚ ₊ ‧ 🌷 about me 🌷 ‧ ₊ ˚</h3>
+<h3 align="center">☾ about</h3>
 
 <p align="center">
-  🔭 exploring OpenCV and hand tracking<br>
-  🌱 learning computer vision, one project at a time<br>
-  🛠️ latest: <a href="https://github.com/FarandKennard/hand-blur">hand-blur</a>
+  learning OpenCV and hand tracking<br>
+  latest work: <a href="https://github.com/FarandKennard/hand-blur">hand-blur</a>
 </p>
 
-<h3 align="center">˚ ₊ ‧ 🧁 tools 🧁 ‧ ₊ ˚</h3>
+<h3 align="center">☾ tools</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-CBA6F7?style=for-the-badge&logo=python&logoColor=1E1E2E">
-  <img src="https://img.shields.io/badge/OpenCV-F5C2E7?style=for-the-badge&logo=opencv&logoColor=1E1E2E">
-  <img src="https://img.shields.io/badge/MediaPipe-89DCEB?style=for-the-badge&logo=mediapipe&logoColor=1E1E2E">
-  <img src="https://img.shields.io/badge/Git-FAB387?style=for-the-badge&logo=git&logoColor=1E1E2E">
+  <img src="https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=A78BFA">
+  <img src="https://img.shields.io/badge/OpenCV-161B22?style=for-the-badge&logo=opencv&logoColor=A78BFA">
+  <img src="https://img.shields.io/badge/MediaPipe-161B22?style=for-the-badge&logo=mediapipe&logoColor=A78BFA">
+  <img src="https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=A78BFA">
 </p>
 
-<h3 align="center">˚ ₊ ‧ 🌙 stats 🌙 ‧ ₊ ˚</h3>
+<h3 align="center">☾ stats</h3>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=FarandKennard&theme=catppuccin-mocha&hide_border=true">
+  <img src="https://streak-stats.demolab.com?user=FarandKennard&hide_border=true&background=0D1117&ring=A78BFA&fire=C9B6F2&currStreakLabel=C9B6F2&sideLabels=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E">
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FarandKennard&layout=compact&theme=catppuccin_mocha&hide_border=true">
-</p>
+<h3 align="center">☾ contributions</h3>
 
-<h3 align="center">˚ ₊ ‧ 🐍 snake 🐍 ‧ ₊ ˚</h3>
+<img src="https://raw.githubusercontent.com/FarandKennard/FarandKennard/output/snake-dark.svg" width="100%">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FarandKennard/FarandKennard/output/snake-dark.svg">
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/FarandKennard/FarandKennard/output/snake.svg" width="100%">
-</picture>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:CBA6F7,100:F5C2E7&height=100&section=footer" width="100%">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2D1B4E,50:1A1033,100:0D1117&height=100&section=footer" width="100%">
