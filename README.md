@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,60:1E0B36,100:7C3AED&height=160&section=header" width="100%">
+
 <h1 align="center">F A R A N D &nbsp; K E N N A R D</h1>
 
 <p align="center"><i>quietly teaching computers to see</i></p>
@@ -36,3 +38,5 @@
 </p>
 
 <p align="center">⸻ ✦ ⸻</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,40:1E0B36,100:000000&height=120&section=footer" width="100%">
