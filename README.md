@@ -1,111 +1,38 @@
+<h1 align="center">F A R A N D &nbsp; K E N N A R D</h1>
 
-<div align="center">
+<p align="center"><i>quietly teaching computers to see</i></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,40:24134a,75:7b2cbf,100:ff4fa3&height=180&section=header&text=FARAND%20KENNARD&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CREATIVE%20MIND%20%2F%20CODE%20IN%20PROGRESS&descAlignY=60&descSize=12" width="100%"/>
+<p align="center">⸻ ✦ ⸻</p>
+
+<p align="center">
+  A beginner programmer from Indonesia,<br>
+  exploring computer vision one project at a time.
+</p>
 
 <br>
 
-# FARAND KENNARD
+<h3 align="center">S E L E C T E D &nbsp; W O R K</h3>
 
-`DESIGNER` · `DEVELOPER` · `CREATIVE THINKER`
+<p align="center">
+  <a href="https://github.com/FarandKennard/hand-blur"><b>hand-blur</b></a><br>
+  <sub>a hand gesture that softens the world</sub>
+</p>
 
-*Building things, breaking things, learning things.*
+<br>
 
-[![GitHub](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FarandKennard)
-[![Profile](https://img.shields.io/badge/PROFILE-24134a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FarandKennard)
+<h3 align="center">C R A F T</h3>
 
-</div>
+<p align="center">
+  <code>Python</code> &nbsp; <code>OpenCV</code> &nbsp; <code>MediaPipe</code> &nbsp; <code>Git</code>
+</p>
 
----
+<br>
 
-## ✦ ABOUT ME
+<h3 align="center">C U R R E N T L Y</h3>
 
-```yaml
-name: Farand Kennard Fauzi
-location: Indonesia
-status: learning & creating
-interest:
-  - Programming
-  - Graphic Design
-  - Video Editing
-  - Computer Vision
-  - Creative Technology
-```
+<p align="center">
+  learning computer vision<br>
+  building small things that move
+</p>
 
-A creative individual interested in the intersection of technology and visual art.
-
-Currently learning to build things with code while exploring different creative possibilities.
-
----
-
-## ✦ TECH STACK
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,javascript,html,css,flutter,git,vscode,github,figma&theme=dark" />
-
-</div>
-
----
-
-## ✦ CURRENTLY EXPLORING
-
-| FIELD | INTEREST |
-|:---|:---|
-| Programming | Python & JavaScript |
-| Computer Vision | OpenCV & MediaPipe |
-| Development | Web & Flutter |
-| Design | UI/UX & Graphic Design |
-| Creative | Video Editing & Motion Design |
-
----
-
-## ✦ PROJECTS
-
-<div align="center">
-
-<a href="https://github.com/FarandKennard/hand-blur">
-<img src="https://img.shields.io/badge/HAND--BLUR-Python-111111?style=for-the-badge&logo=python&logoColor=ff78c8"/>
-</a>
-
-<a href="https://github.com/FarandKennard/Painting-with-hand">
-<img src="https://img.shields.io/badge/PAINTING--WITH--HAND-OpenCV-24134a?style=for-the-badge&logo=opencv&logoColor=white"/>
-</a>
-
-</div>
-
-
----
-
-
-## ✦ GITHUB STATISTICS
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=FarandKennard&show_icons=true&theme=midnight-purple&hide_border=true" width="48%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FarandKennard&layout=compact&theme=midnight-purple&hide_border=true" width="48%"/>
-
-</div>
-
----
-
-<div align="center">
-
-### `END OF TRANSMISSION`
-
-**STAY CURIOUS. KEEP CREATING.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4fa3,50:7b2cbf,100:050505&height=100&section=footer" width="100%"/>
-
-</div>
-
-
-## ✦ CONTRIBUTION SNAKE
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/FarandKennard/FarandKennard/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
-
-</div>
-
+<p align="center">⸻ ✦ ⸻</p>
